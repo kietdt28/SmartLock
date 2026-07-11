@@ -1,0 +1,12 @@
+dependencies:
+  garag/esp-idf-pn532: '*'
+  tny-robotics/sh1106-esp-idf: ^1.0.0
+  atanisoft/esp_lcd_touch_xpt2046: "~1.0.0"
+  espressif/esp_cam_sensor: "*"
+  espressif/esp_lcd_ili9341: ^2.0.2
+  nicolaielectronics/mpr121: ^0.0.2
+  espressif/esp_lvgl_port: ">=2.0.0"
+  lvgl/lvgl: ">=8.3.0,<9.0.0"
+  espressif/esp_jpeg: "*"
+  espressif/esp-dl: "^3.1.0"
+  
